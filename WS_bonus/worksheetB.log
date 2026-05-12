@@ -1,0 +1,82 @@
+    1  cd ~
+    2  ls -latr
+    3  cd Desktop/
+    4  mkdir cs149
+    5  cd cs149/
+    6  git init
+    7  cd
+    8  sudo apt update
+    9  sudo apt install git -y
+   10  git --version
+   11  cd Desktop/
+   12  cd cs149/
+   13  git init
+   14  git remote add origin https://github.com/quangnguyen1705/CS149
+   15  git config --global user.email "quangnguyen1705@gmail.com"
+   16  git config --global user.name "Dang Quang Nguyen"
+   17  mkdir WS_bonus
+   18  cd WS_bonus/
+   19  git add .
+   20  wget -O out.pdf https://tinyurl.com/yy94jltt
+   21  ls -latr
+   22  history > cmd.log
+   23  head cmd.log
+   24  git add cmd.log
+   25  git commit -m "Add worksheet bonus command log"
+   26  git branch 
+   27  git push -u origin master
+   28  git push -u origin main
+   29  git push -u origin master
+   30  git branch -M main
+   31  git push -u origin main
+   32  cd ..
+   33  git remote set-url origin git@github.com:quangnguyen1705/CS149.git
+   34  cd WS_bonus/
+   35  clear
+   36  git add .
+   37  cd Desktop/cs149/
+   38  cd WS_bonus/
+   39  git add cmd.log
+   40  git commit -m "Add worksheet bonus command log"
+   41  ls
+   42  git branch
+   43  git push -u origin
+   44  git push --set upstream origin main
+   45  git push --set-upstream origin main
+   46  cd
+   47  git clone git://g.csail.mit.edu/xv6-labs-2023
+   48  cd xv6-labs-2023/
+   49  make qemu
+   50  cd ..
+   51  sudo apt update
+   52  sudo apt install -y git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-unknown-elf binutils-riscv64-unknown-elf
+   53  riscv64-unknown-elf-gcc --version
+   54  qemu-system-riscv64 --version
+   55  cd xv6-labs-2023/
+   56  make clean
+   57  make qemu
+   58  cd xv6-labs-2023/
+   59  nano user/sleep.c
+   60  ls
+   61  ls user/
+   62  ls
+   63  clear
+   64  ls
+   65  vi Makefile 
+   66  cd ..
+   67  rm -rf xv6-labs-2023/
+   68  ls
+   69  git clone git://g.csail.mit.edu/xv6-labs-2023
+   70  cd xv6-labs-2023/
+   71  make qemu
+   72  clear
+   73  vi user/sleep.c
+   74  vi Makefile 
+   75  cd xv6-labs-2023/
+   76  ls user/
+   77  vi Makefile 
+   78  cd xv6-labs-2023/
+   79  vi Makefile 
+   80  make qemu
+   81  ./grade-lab-util sleep
+   82  history > worksheetB.log

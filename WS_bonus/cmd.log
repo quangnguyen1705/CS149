@@ -1,0 +1,22 @@
+    1  cd ~
+    2  ls -latr
+    3  cd Desktop/
+    4  mkdir cs149
+    5  cd cs149/
+    6  git init
+    7  cd
+    8  sudo apt update
+    9  sudo apt install git -y
+   10  git --version
+   11  cd Desktop/
+   12  cd cs149/
+   13  git init
+   14  git remote add origin https://github.com/quangnguyen1705/CS149
+   15  git config --global user.email "quangnguyen1705@gmail.com"
+   16  git config --global user.name "Dang Quang Nguyen"
+   17  mkdir WS_bonus
+   18  cd WS_bonus/
+   19  git add .
+   20  wget -O out.pdf https://tinyurl.com/yy94jltt
+   21  ls -latr
+   22  history > cmd.log
